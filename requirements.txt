@@ -1,0 +1,34 @@
+# Core dependencies
+langgraph>=0.2.0
+langchain>=0.1.0
+langchain-openai>=0.1.0
+openai>=1.0.0
+
+# MCP Server
+mcp>=0.1.0
+
+# Jira integration
+jira>=3.5.0
+
+# SharePoint integration (using Office365-REST-Python-Client)
+Office365-REST-Python-Client>=2.5.0
+
+# Validation and data handling
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+
+# Testing
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
+hypothesis>=6.98.0
+
+# Utilities
+aiohttp>=3.9.0
+tenacity>=8.2.0
+
+# Document generation
+python-docx>=1.1.0
+markdown>=3.5.0
+
+# Web interface
+gradio>=4.0.0
